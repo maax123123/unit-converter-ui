@@ -19,7 +19,7 @@ public class UI {
         createComponents();
         layout();
         setupWindow();
-        addHint(input, "Введите число");
+        addHint(input, "Сколько?");
     }
 
     private void createComponents() {
